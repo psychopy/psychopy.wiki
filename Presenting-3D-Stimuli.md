@@ -23,7 +23,7 @@ Currently, PsychoPy does not support skeletal animations and deformable meshes. 
 
 # Creating and Drawing 3D Stimuli
 
-Using 3D stimuli is similar to 2D stimuli, where one creates a new instance of a stimulus object and then calling the object’s draw() method to have it appear on-screen. There are some differences however, as 3D stimuli use a different coordinate system and means of specifying their pose (position and orientation). There also are some additional steps required to the window to ensure objects appear with correct perspective and size.
+Using 3D stimuli is similar to 2D stimuli, where one creates a new instance of a stimulus object and then calling the object’s `draw()` method to have it appear on-screen. There are some differences however, as 3D stimuli use a different coordinate system and means of specifying their pose (position and orientation). There also are some additional steps required to the window to ensure objects appear with correct perspective and size.
 
 ## Coordinate System for 3D Objects
 
@@ -31,7 +31,9 @@ The world axes for the 3D coordinate system follows the same right-handed conven
 
 ## Position
 
-Units used to specify the position of objects in a 3D scene are always in meters, unlike 2D stimuli where you get a variety of options (e.g. height, norm, cm, degree, etc.) to chose from. The coordinate for the position of an object (pos) is specified as a length-3 vector (x, y, z) instead of (x, y) with 2D stimuli to account for the additional dimension. Units are setup in a way that virtual and physical spaces are mapped onto each other. This means that if a virtual object is placed 1 meter away from the viewer, it will appear like a physical object with similar dimensions placed at that distance. Since the origin is located at the screen, the position of the viewer is offset along the +Z axis by the screen distance defined in the monitor configuration. 
+Units used to specify the position of objects in a 3D scene are always in meters, unlike 2D stimuli where you get a variety of options (e.g. height, norm, cm, degree, etc.) to chose from. The coordinate for the position of an object (pos) is specified as a length-3 vector (x, y, z) instead of (x, y) with 2D stimuli to account for the additional dimension. You can set the position of an object at any time by calling `setPos`. The object will appear at the new position the next time its drawn. 
+
+Units are setup in a way that virtual and physical spaces are mapped onto each other. This means that if a virtual object is placed 1 meter away from the viewer, it will appear like a physical object with similar dimensions placed at that distance. Since the origin is located at the screen, the position of the viewer is offset along the +Z axis by the screen distance defined in the monitor configuration. 
 
 
 ***
@@ -45,7 +47,7 @@ Units used to specify the position of objects in a 3D scene are always in meters
 
 ## Orientation
 
-The orientation (ori) of a 3D object is not stored as an angle like 2D stimuli, but rather a length-4 vector known as a quaternion (x, y, z, w). Quaternions are a tricky subject and less intuitive than simply representing rotations as Euler angles, but its necessary to represent rotations this way when working with 3D objects (for reasons outside the scope of this document). Thankfully, PsychoPy comes with a large collection of well documented functions in the mathtools library for working with quaternions, including routines for converting between quaternions and more intuitive representations of rotation such as axis-angle.
+The orientation (ori) of a 3D object is not stored as an angle like 2D stimuli, but rather a length-4 vector known as a quaternion (x, y, z, w). Quaternions are a tricky subject and less intuitive than simply representing rotations as Euler angles, but its necessary to represent rotations this way when working with 3D objects (for reasons outside the scope of this document). Thankfully, PsychoPy comes with a large collection of well documented functions in the mathtools library for working with quaternions, including routines for converting between quaternions and more intuitive representations of rotation such as axis-angle. A 3D stimuli's orientation can be set by calling and passing a quaternion to `setOri`. For convienence, the stimuli instance has a method called `setOriAxisAngle` which allows you to set the orientation using an angle in degrees and an axis vector to rotate about.
 
 ## View and Projection Transformations
 
