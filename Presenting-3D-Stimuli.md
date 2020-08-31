@@ -23,7 +23,7 @@ Currently, PsychoPy does not support skeletal animations and deformable meshes. 
 
 # Creating and Drawing 3D Stimuli
 
-Using 3D stimuli is similar to 2D stimuli, where one creates a new instance of a stimulus object and then calling the object’s `draw()` method to have it appear on-screen. There are some differences however, as 3D stimuli use a different coordinate system and means of specifying their pose (position and orientation). There also are some additional steps required to the window to ensure objects appear with correct perspective and size.
+Using 3D stimuli is similar to 2D stimuli, where one creates a new instance of a stimulus object and then calling the object’s `draw()` method to have it appear on-screen. There are some differences however, as 3D stimuli use a different coordinate system and means of specifying their pose (position and orientation). There also are some additional steps required to the setup the window to ensure objects appear with correct perspective and size.
 
 ## Coordinate System for 3D Objects
 
