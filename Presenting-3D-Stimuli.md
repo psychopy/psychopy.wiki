@@ -106,6 +106,12 @@ The annotated example below shows how to render a 3D box:
     win.close()
     core.quit()
 
+Here is the result of running the above code:
+
+![box_example](https://user-images.githubusercontent.com/5150568/91749582-b05da800-eb8f-11ea-82ed-3a688d116bca.png)
+
+We can see an outline of a cube however, it appears flat since we have not yet defined any light sources in our scene.
+
 # Coming Soon
 
 * Lighting
