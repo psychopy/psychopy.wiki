@@ -1,11 +1,7 @@
-## Changes and Additions
+# PsychoPy Wiki
 
-For a list of recent changes and additions to PsychoPy, see the [Changelog](https://github.com/psychopy/psychopy/wiki/Changelog).
+## Contents
 
-## PsychoPy Enhancement Proposals (PEPs):
-
-[PEP1. Advanced looping and branching options](https://github.com/psychopy/psychopy/wiki/PEP1.-Advanced-looping-and-branching-options)
-
-## Tutorials and Recipes
-
-[Presenting 3D Stimuli](https://github.com/psychopy/psychopy/wiki/Presenting-3D-Stimuli)
+1. [Changelog](https://github.com/psychopy/psychopy/wiki/Changelog) - List of recent changes and additions to PsychoPy.
+2. [PEP1. Advanced looping and branching options](https://github.com/psychopy/psychopy/wiki/PEP1.- Advanced-looping-and-branching-options)
+3. [Tutorials and Recipes](https://github.com/psychopy/psychopy/wiki/Tutorials-and-Recipes) - Community contributed user guides for Coder and Builder.
