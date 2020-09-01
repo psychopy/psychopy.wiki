@@ -1,4 +1,4 @@
-# PsychoPy Wiki
+Welcome to the PsychoPy Wiki on GitHub.
 
 ## Contents
 
