@@ -1,5 +1,3 @@
-# Tutorials and Recipes
-
 This section contains tutorials and "recipes" for PsychoPy Coder and Builder.
 
 ## Coder
