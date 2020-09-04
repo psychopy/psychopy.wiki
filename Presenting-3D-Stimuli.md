@@ -31,7 +31,7 @@ The world axes for the 3D coordinate system follows the same right-handed conven
 
 ## Position
 
-Units used to specify the position of objects in a 3D scene are always in meters, unlike 2D stimuli where you get a variety of options (e.g. height, norm, cm, degree, etc.) to chose from. The coordinate for the position of an object (pos) is specified as a length-3 vector (x, y, z) instead of (x, y) with 2D stimuli to account for the additional dimension. You can set the position of an object at any time by calling `setPos`. The object will appear at the new position the next time its drawn. 
+Units used to specify the position of objects in a 3D scene are always in meters, unlike 2D stimuli where you get a variety of options (e.g. height, norm, cm, etc.) to chose from. The coordinate for the position of an object (pos) is specified as a length-3 vector (x, y, z) instead of (x, y) with 2D stimuli to account for the additional dimension. You can set the position of an object at any time by calling `setPos`. The object will appear at the new position the next time its drawn. 
 
 Units are setup in a way that virtual and physical spaces are mapped onto each other. This means that if a virtual object is placed 1 meter away from the viewer, it will appear like a physical object with similar dimensions placed at that distance. Since the origin is located at the screen, the position of the viewer is offset along the +Z axis by the screen distance defined in the monitor configuration. 
 
@@ -51,7 +51,7 @@ The orientation (ori) of a 3D object is not stored as an angle like 2D stimuli, 
 
 ## View and Projection Transformations
 
-Unlike 2D stimuli, you must also configure the Window to apply the appropriate view and projection transformations for 3D objects to appear at the intended distance and with correct perspective. The required math for view and projection is handled by PsychoPy, provided that a valid monitor configuration for the Window. There are several methods associated with the Window class which automatically apply the necessary transformations. These functions need to be called prior to drawing any 3D stimuli at least once per frame. For basic rendering with perspective, calling `setPerspectiveView` will suffice. 
+Unlike 2D stimuli, you must also configure the Window to apply the appropriate view and projection transformations for 3D objects to appear at the intended distance and with correct perspective. The required math for view and projection is handled by PsychoPy, provided that a valid monitor configuration for the Window is specified. There are several methods associated with the Window class which automatically apply the necessary transformations. These functions need to be called prior to drawing any 3D stimuli at least once per frame. For basic rendering with perspective, calling `setPerspectiveView` will suffice. **Note that these transformation functions should only be used when the Window is in fullscreen mode!**
 
 *Several other transform functions are available such as `setOffAxisView` intended for stereoscopic rendering, these will be covered at some point.*
 
@@ -111,6 +111,28 @@ Here is the result of running the above code:
 ![box_example](https://user-images.githubusercontent.com/5150568/91749582-b05da800-eb8f-11ea-82ed-3a688d116bca.png)
 
 We can see an outline of a cube however, it appears flat and dark since we have not yet defined any light sources or materials.
+
+## Rigid Bodies
+
+The pose (position and orientation) of a 3D stimulus is represented by the `RigidBodyPose` instance which is accessible through the stimuli's `thePose` property. The `RigidBodyPose` class has two properties, `pos` and `ori` which contain vectors specifying the coordinate and quaternion that define the position and orientation of the object. For convenience, setters and getters of 3D classes for `pos` and `ori` update `thePose`.
+
+```
+myStim.thePose.pos = (0, 0, -10)
+
+# same as ...
+
+myStim.pos = (0, 0, -10)
+
+```
+
+Users can create their own instances of `RigidBodyPose` which don't have an associated stimulus and set them as `thePose` to update the pose of a stimulus.
+
+```
+rbPose = RigidBodyPose(pos=(1, 2, -5))
+myStim.thePose = rbPose
+```
+
+*More on this topic soon!*
 
 # Coming Soon
 
