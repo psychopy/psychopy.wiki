@@ -1,25 +1,7 @@
+This is purely for tracking changes for upcoming releases. The full changelog for PsychoPy is at https://www.psychopy.org/changelog.html
 
-PsychoPy 2020.2.0
------------------
+## Next Bug-fix Release (2020.2.5?):
 
-NEW FEATURES:
 
-- Form components now work online and support (in both lab-based and online versions):
+## Next Major Release (2020.3.0?):
 
-  - free text
-  - ratings and sliders
-  - choice boxes (radio buttons)
-  - descriptions (no response)
-  - headings
-
-- New look, including dark mode, customizable themes and new flat buttons (you
-  can choose a Classic theme to get the old buttons back for comfort)
-- Improved Runner:
-
-  - Builder/Coder provide options to run directly (Ctrl-R) and Runner only then used to show stdout
-  - more visible how to save/open Runner filelists
-  - Runner filelists saved as `.psyrun` files and can be loaded into PsychoPy with a double-click
-
-FIXES:
-
-- so many!
