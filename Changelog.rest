@@ -1,7 +1,8 @@
 This is purely for tracking changes for upcoming releases. The full changelog for PsychoPy is at https://www.psychopy.org/changelog.html
 
-## Next Bug-fix Release (2020.2.5?):
+Next Bug-fix Release (2020.2.5?)
+-----------------------------------
 
-
-## Next Major Release (2020.3.0?):
+Next Major Release (2020.3.0?)
+-----------------------------------
 
